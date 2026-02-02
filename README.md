@@ -23,11 +23,15 @@ Run the server:
 uvicorn main:app --reload
 ```
 
-Run tests (pytest will be added in PR2):
+Run tests:
 
 ```powershell
 pytest
 ```
+
+## CI
+
+GitHub Actions runs `pytest` on every pull request.
 
 ## Endpoints
 
